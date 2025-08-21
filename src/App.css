@@ -1,0 +1,30 @@
+.App {
+  display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+      height: 500px;
+      width: 500px;
+}
+.cell{
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.zombie-cell{
+  border: 1px solid red;
+  background-color: red;
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+
+.player-cell{
+  border: 1px solid green;
+  background-color: green;
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
